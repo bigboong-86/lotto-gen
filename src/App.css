@@ -1,0 +1,66 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+}
+
+h1 {
+  color: #fff;
+  text-shadow: 0 0 10px #ff00de, 0 0 20px #ff00de;
+  margin-bottom: 50px;
+}
+
+.numbers-container {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 40px;
+  height: 80px;
+}
+
+.ball {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  border: 2px solid white;
+}
+
+/* 로또 색상 규칙 */
+.ball.yellow { background-color: #fbc400; color: black; }
+.ball.blue { background-color: #69c8f2; color: white; }
+.ball.red { background-color: #ff7272; color: white; }
+.ball.gray { background-color: #aaaaaa; color: white; }
+.ball.green { background-color: #b0d840; color: white; }
+
+.draw-button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  background: linear-gradient(45deg, #ff00de, #00d4ff);
+  border: none;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.draw-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 0, 222, 0.6);
+}
